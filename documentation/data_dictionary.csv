@@ -1,0 +1,25 @@
+
+Column,Description,Data_Type,Category
+Invoice ID,Unique invoice identifier for each transaction,String,Identifier
+Branch,Branch code associated with the transaction,String,Categorical
+City,City where the supermarket branch is located,String,Geographical
+Customer_type,Customer membership category such as Member or Normal,String,Categorical
+Gender,Gender category recorded for the customer,String,Categorical
+Product line,Product category associated with the purchase,String,Categorical
+Unit price,Price of one unit of the purchased product,Float,Numerical
+Quantity,Number of units purchased in the transaction,Integer,Numerical
+Tax 5%,Tax amount recorded for the transaction,Float,Numerical
+Total,Total transaction amount including recorded tax,Float,Numerical
+Date,Date on which the transaction occurred,Date,Temporal
+Time,Time at which the transaction occurred,Time,Temporal
+Payment,Payment method used for the transaction,String,Categorical
+cogs,Cost of goods sold recorded in the dataset,Float,Numerical
+gross margin percentage,Gross margin percentage recorded in the dataset,Float,Numerical
+gross income,Gross income amount recorded for the transaction,Float,Numerical
+Rating,Customer rating associated with the transaction,Float,Numerical
+Country,Country associated with the transaction,String,Geographical
+Hour,Hour extracted from the transaction time,Integer,Derived
+Month,Month name derived from the transaction date,String,Derived
+Month No,Numeric month extracted from the transaction date,Integer,Derived
+Weekday,Weekday name derived from the transaction date,String,Derived
+Weekday No,Numeric weekday index derived from the transaction date,Integer,Derived
