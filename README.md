@@ -31,7 +31,7 @@ The project covers the complete analytics workflow — from data cleaning and pr
 - Analyse gross income and customer ratings.
 - Develop meaningful business KPIs and recommendations.
 
-## 📂 Dataset Overview
+## Dataset Overview
 
 The project uses a supermarket sales dataset containing **1,000 transaction records**.
 
@@ -54,7 +54,7 @@ The project uses a supermarket sales dataset containing **1,000 transaction reco
 
 > Dataset attribution and licensing details are documented in [`DATA_SOURCES.md`](DATA_SOURCES.md).
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Technology | Application |
 |:---|:---|
@@ -67,7 +67,7 @@ The project uses a supermarket sales dataset containing **1,000 transaction reco
 | Power BI | Interactive dashboard |
 | Git & GitHub | Version control |
 
-## ⚙️ Project Workflow
+## Project Workflow
 
 ```text
 Raw Dataset
@@ -94,7 +94,7 @@ Power BI Dashboard
 Business Insights & Recommendations
 ```
 
-## 🔍 Business Questions
+## Business Questions
 
 The analysis focuses on answering the following questions:
 
